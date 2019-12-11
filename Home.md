@@ -7,7 +7,7 @@ Welcome to the BTU to do list !
 
 # Aralık ayında yapılacaklar;
 [ ] DELTA test geliştirme <br/>
-[ ] Mininet atak testleri 
+[X] Mininet atak testleri 
 * sample 
 * https://chandanduttachowdhury.wordpress.com/2017/08/15/securenet-simulating-a-secure-network-with-mininet/
 
